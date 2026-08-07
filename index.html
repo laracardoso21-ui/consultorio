@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Contato</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+  <h2>Agendamento de Consulta Andrade</h2>
+
+  <form action="https://formspree.io/f/mnpajnkp" method="POST">
+    <section>
+      <p>
+        <label for="service">
+          <span>Especialidade/Serviço:</span>
+        </label>
+        <select id="service" name="service" required>
+          <option value="" disabled selected>Selecione uma especialidade</option>
+          <option value="clinica-geral">Clínica Geral</option>
+          <option value="dentista">Odontologia</option>
+          <option value="fisioterapia">Fisioterapia</option>
+          <option value="dermatologia">Dermatologia</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="doctor">
+          <span>Profissional de preferência:</span>
+          <strong><abbr title="obrigatório">*</abbr></strong>
+        </label>
+        <input type="text" id="doctor" name="doctor" placeholder="Nome do médico ou especialista" />
+      </p>
+      <p>
+        <label for="appointment-date">
+          <span>Data do atendimento:</span>
+          <strong><abbr title="obrigatório">*</abbr></strong>
+          <em>formatado como aaaa/mm/dd</em>
+        </label>
+        <input type="date" id="appointment-date" name="appointment_date" required />
+      </p>
+
+      <p>
+        <button type="submit">Confirmar Agendamento</button>
+      </p>
+    </section>
+  </form>
+</div>
+
+  
